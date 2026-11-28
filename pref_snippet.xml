@@ -1,0 +1,11 @@
+<!-- Di XML layar "Ponsel saya" (cari key: device_name_preference), tempel TEPAT SESUDAH
+     elemen device_name_preference. Salin atribut layout/order/icon dari elemen itu agar
+     tampilannya sama; yang berbeda hanya key, title, dan intent. -->
+<Preference
+    android:title="Senza Addon's"
+    android:key="senza_addons">
+    <intent
+        android:action="android.intent.action.MAIN"
+        android:targetPackage="com.android.settings"
+        android:targetClass="com.senza.addons.SenzaAddonsActivity"/>
+</Preference>

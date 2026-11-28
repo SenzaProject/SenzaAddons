@@ -1,0 +1,5 @@
+# Hook banner XOS (opsional). Di class yang memegang view kartu XOS (kemungkinan
+# com/transsion/settings/deviceinfo/aboutphone/OsVersionController atau layout header
+# MyDeviceInfoFragment), sesudah view kartu didapat di register vX, tambahkan:
+invoke-static {vX}, Lcom/senza/addons/SenzaBanner;->apply(Landroid/view/View;)V
+# Kirim smali class tersebut ke saya agar titik sisipnya saya tentukan persis.

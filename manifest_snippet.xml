@@ -1,0 +1,8 @@
+<!-- Tempel di dalam <application> pada AndroidManifest.xml TranSettings (MT Manager) -->
+<activity android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar" android:label="Senza Addon's" android:name="com.senza.addons.SenzaAddonsActivity" android:exported="false" android:configChanges="orientation|screenSize|uiMode|keyboardHidden"/>
+<service android:name="com.senza.addons.SenzaService" android:exported="false"/>
+<receiver android:name="com.senza.addons.SenzaBootReceiver" android:exported="true">
+    <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+    </intent-filter>
+</receiver>
